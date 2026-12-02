@@ -47,3 +47,15 @@ figure{margin:0}.hero-photo img{width:100%;height:auto;display:block;border-radi
 .lightbox button:hover,.lightbox button:focus{background:rgba(255,255,255,.28)}
 .lb-close{top:12px;right:12px}.lb-prev{left:10px;top:50%;transform:translateY(-50%)}.lb-next{right:10px;top:50%;transform:translateY(-50%)}
 @media(max-width:600px){.pgrid{grid-template-columns:repeat(2,1fr);gap:10px}.pgrid figcaption{font-size:.8rem;padding:8px}.lightbox{padding:56px 8px}.lb-prev,.lb-next{top:auto;bottom:10px;transform:none}.lb-prev{left:calc(50% - 60px)}.lb-next{right:calc(50% - 60px)}.page-hero{padding:36px 0}}
+
+.bbb-seal{text-align:center}
+.bbb-seal a{display:inline-block}
+.bbb-seal img{max-width:min(100%,293px);height:auto;background:none;padding:0;border-radius:0;vertical-align:middle}
+.bbb-cfr{margin:8px 0 0;font-size:.85rem;font-weight:600}
+.bbb-cfr a{text-decoration:none}
+.bbb-cfr a:hover{text-decoration:underline}
+.why-bbb{margin:32px 0 8px}
+.why-bbb .bbb-cfr a{color:var(--navy)}
+footer .bbb-foot{margin-top:28px;text-align:center}
+footer .bbb-cfr a{color:#9ae6b4}
+footer .bbb-seal img{background:#fff;padding:10px 12px;border-radius:8px}
